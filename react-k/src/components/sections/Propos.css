@@ -1,0 +1,162 @@
+.propos-content {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    width: min(1120px, calc(100% - 32px));
+    margin: 0 auto 22px;
+    padding: 14px 20px;
+    background-color: #e4efff;
+    border-radius: 14px;
+}
+
+.propos-content img {
+    width: 38%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+.propos-text {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.propos-text h2,
+.propos-text p {
+    margin: 0;
+}
+
+.propos-text h2,
+.why-us h2,
+.testimonial h2 {
+    color: #192b50;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.propos-text p {
+    max-width: 430px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.why-us {
+    width: min(1120px, calc(100% - 32px));
+    margin: 0 auto 22px;
+    text-align: center;
+}
+
+.why-us h2 {
+    margin: 0 0 12px;
+    font-size: 18px;
+}
+
+.why-us-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.why-us-item p {
+    margin: 4px 0 0;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.why-us-icon {
+    display: inline-block;
+    font-size: 27px;
+    line-height: 1;
+}
+
+.why-us-icon.star {
+    color: #ffb900;
+}
+
+.why-us-icon.heart {
+    color: #ff444f;
+}
+
+.why-us-icon.smile {
+    color: #4a9cff;
+}
+
+.testimonial {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: min(1120px, calc(100% - 32px));
+    margin: 0 auto 20px;
+    padding: 12px 20px;
+    background: #eee8ff;
+    border-radius: 14px;
+}
+
+.testimonial-avatar {
+    flex: 0 0 auto;
+    font-size: 42px;
+}
+
+.testimonial-copy {
+    flex: 1;
+}
+
+.testimonial h2 {
+    margin: 0 0 4px;
+    font-size: 15px;
+}
+
+.testimonial blockquote {
+    margin: 0;
+    color: #4e5570;
+    font-size: 13px;
+    font-style: italic;
+}
+
+.testimonial cite {
+    display: block;
+    margin-top: 2px;
+    font-size: 11px;
+}
+
+.testimonial-rating {
+    color: #ffb900;
+    font-size: 17px;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 600px) {
+    .propos-content {
+        align-items: flex-start;
+        gap: 14px;
+        padding: 12px;
+    }
+
+    .propos-content img {
+        width: 42%;
+        height: 120px;
+    }
+
+    .propos-text h2 {
+        font-size: 17px;
+    }
+
+    .propos-text p {
+        font-size: 12px;
+    }
+
+    .testimonial {
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .testimonial-avatar {
+        font-size: 34px;
+    }
+
+    .testimonial-rating {
+        font-size: 14px;
+        letter-spacing: 0;
+    }
+}

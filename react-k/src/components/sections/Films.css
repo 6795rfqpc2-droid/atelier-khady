@@ -1,0 +1,62 @@
+.films {
+    width: min(1120px, calc(100% - 32px));
+    margin: 0 auto;
+    padding: 24px 0 36px;
+}
+
+.films h2 {
+    font-size: 26px;
+    color: #192b50;
+    margin-bottom: 25px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.films-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.film-card {
+    background-color: #fff;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(23, 35, 63, 0.1);
+    border-radius: 12px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.film-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(23, 35, 63, 0.15);
+}
+
+.film-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px 12px 0 0;
+}
+
+.film-card h3 {
+    margin: 0;
+    padding: 14px 16px;
+    color: #192b50;
+    font-size: 17px;
+}
+
+@media (max-width: 700px) {
+    .films-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .films-container {
+        grid-template-columns: 1fr;
+    }
+
+    .film-card img {
+        height: 220px;
+    }
+}

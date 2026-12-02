@@ -1,0 +1,44 @@
+.site-navbar {
+    background: #fff !important;
+    box-shadow: 0 2px 12px rgba(23, 35, 63, 0.08);
+}
+
+.site-navbar .container {
+    gap: 10px;
+}
+
+.site-navbar .navbar-brand {
+    margin-right: auto;
+    font-size: 20px;
+}
+
+.site-navbar .nav-link {
+    color: #17233f;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.cine {
+    color: #17233f;
+    font-weight: bold;
+}
+
+.kids {
+    color: red;
+    font-weight: bold;
+}
+
+.site-navbar .nav-link:hover,
+.site-navbar .nav-link:focus {
+    color: red;
+    border-bottom: 2px solid red;
+}
+
+@media (max-width: 991px) {
+    .site-navbar .nav-link:hover,
+    .site-navbar .nav-link:focus {
+        border-bottom: 0;
+    }
+}
+
+

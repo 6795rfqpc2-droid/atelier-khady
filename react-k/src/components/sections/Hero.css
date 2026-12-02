@@ -1,0 +1,131 @@
+
+/* BANNIÈRE PRINCIPALE */
+.hero {
+    min-height: 300px;
+    margin: 22px auto;
+    padding: 32px clamp(20px, 7vw, 88px);
+    width: min(1120px, calc(100% - 32px));
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto auto;
+    align-items: center;
+    column-gap: 30px;
+
+    background-color: #e4efff;
+    border-radius: 18px;
+}
+
+/* TITRE */
+.hero h1 {
+    grid-column: 1;
+    grid-row: 1;
+
+    font-size: clamp(36px, 5vw, 55px);
+    font-weight: 800;
+    color: #192b50;
+    line-height: 1.15;
+    margin: 0;
+}
+
+/* MOTS DU TITRE */
+.hero h1 span:first-child {
+    color: #192b50;
+}
+
+.hero h1 span:last-child {
+    color: #ed3737;
+}
+
+/* SOUS-TITRE */
+.hero p {
+    grid-column: 1;
+    grid-row: 2;
+
+    font-size: 23px;
+    color: #192b50;
+    margin: 10px 0;
+}
+
+/* BOUTON */
+.hero button {
+    grid-column: 1;
+    grid-row: 3;
+
+    width: fit-content;
+    border: none;
+    border-radius: 30px;
+    background-color: #ed3737;
+    padding: 12px 28px;
+    cursor: pointer;
+}
+
+.hero .btn {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/* IMAGE */
+.hero-image {
+    grid-column: 2;
+    grid-row: 1 / 4;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 380px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 5px 16px rgba(23, 35, 63, 0.15);
+}
+
+/* EFFET AU SURVOL */
+.hero button:hover {
+    background-color: #c92030;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .hero {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto auto;
+        text-align: center;
+        padding: 28px 20px;
+    }
+
+    .hero h1,
+    .hero p,
+    .hero button,
+    .hero-image {
+        grid-column: 1;
+    }
+
+    .hero h1 {
+        grid-row: 1;
+        font-size: 38px;
+    }
+
+    .hero p {
+        grid-row: 2;
+    }
+
+    .hero button {
+        grid-row: 3;
+        justify-self: center;
+    }
+
+    .hero-image {
+        grid-row: 4;
+    }
+
+    .hero-image img {
+        height: 200px;
+    }
+}
